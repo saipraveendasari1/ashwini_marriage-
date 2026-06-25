@@ -1,0 +1,6 @@
+{
+  "name": "Wedding Invitation",
+  "description": "A beautiful and elegant static wedding invitation with Venkateswara Namalu theme, bride and groom details, and links to wedding memories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

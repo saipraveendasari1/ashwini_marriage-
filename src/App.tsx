@@ -23,7 +23,7 @@ const weddingDetails: WeddingDetails = {
   auspiciousDetails: "Mula Nakshatrayuktha, Mesha Lagnam",
   dinnerTime: "Sunday, June 28, 2026, from 7:00 p.m. onwards",
   venue: "Sobha Square, Near D-Mart, Srinagar, Gajuwaka, Visakhapatnam",
-  bestWishesFrom: "Praveen & Nithya",
+  bestWishesFrom: "B-Tech Friends",
 };
 
 const templateLinks: TemplateLink[] = [
